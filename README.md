@@ -1,3 +1,7 @@
+
+https://generatorquiz.com
+
+
 Quiz generator es una aplicación SaaS completa desarrollada con Next.js 15 que permite crear cuestionarios inteligentes usando IA. El proyecto implementa un sistema completo de autenticación, procesamiento de pagos con Stripe, y está deployado en Vercel con arquitectura serverless.
 
 ### 🚀 Características Principales
